@@ -7,8 +7,8 @@
   It was tested only against a simulated Paystack inside its test suite, and **never against
   Paystack's real sandbox**.
 
-Paystack's documentation website was not reachable when this was written, so nothing here is
-confirmed from it. Check every item against the current docs before you rely on it.
+Paystack's documentation website refused automated access (a bot check) when this was written,
+so nothing here is confirmed from it. Check every item against the current docs before you rely on it.
 
 ## Basics
 

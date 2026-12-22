@@ -40,8 +40,10 @@ function readMinor(v: unknown): bigint | null {
 ```
 
 - If a provider sends **major units or formatted strings** ("1,500.00"), parse the string with
-  `parseMinor` after removing thousands separators. Don't go through `Number`. Know whether
-  a field is signed (part of the hash) before you normalise it.
+  `parseMinor` after removing thousands separators. Don't go through `Number`. If the field is
+  part of a signature or hash, **verify against the raw string first** and normalise afterwards.
+  (Paga: **[Spec]** subsidiary-operation callbacks send `amount` as a string with commas, which
+  must not be converted before hashing.)
 - If you must send a JavaScript `number` to a provider, convert from `BigInt` only after checking
   it is within `Number.MAX_SAFE_INTEGER`.
 

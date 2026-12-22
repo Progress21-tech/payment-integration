@@ -63,9 +63,11 @@ for it by name, for example: "Use the payment-integration skill to review our we
 - **Testing:** the example project tested these patterns **only against simulated providers in
   its own test suite**. Its records show no transaction against a real Paystack or Paga sandbox,
   and nothing has run live. Test every flow against your provider's sandbox before you rely on it.
-- Paystack's and Paga's documentation websites were not reachable when this was written. The
-  Paystack items marked [Spec] come from Paystack's OpenAPI specification on GitHub. **No Paga item
-  is confirmed against Paga's documentation.**
+- **Paga:** items marked [Spec] were checked against Paga's developer documentation (v1.5) on
+  22 December 2026.
+- **Paystack:** its documentation website refused automated access (a bot check), so the items
+  marked [Spec] come only from Paystack's OpenAPI specification on GitHub. Paystack's webhook
+  signature scheme and full status lists are still [Unverified].
 - This is engineering guidance, not legal or regulatory advice. Holding or moving other people's
   money may need a licence or provider approval where you operate.
 
